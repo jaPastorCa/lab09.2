@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<TabPane prefHeight="500.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21"
+         xmlns:fx="http://javafx.com/fxml/1">
+
+    <tabs>
+        <Tab text="Empleado Vendedor" closable="false">
+            <VBox spacing="10">
+                <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+                <GridPane hgap="10" vgap="10">
+                    <Label text="DNI:" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                    <TextField fx:id="txtDniVendedor" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+                    <Label text="Nombres:" GridPane.columnIndex="2" GridPane.rowIndex="0"/>
+                    <TextField fx:id="txtNombresVendedor" GridPane.columnIndex="3" GridPane.rowIndex="0"/>
+
+                    <Label text="Apellidos:" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                    <TextField fx:id="txtApellidosVendedor" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+                    <Label text="Tasa Comisión:" GridPane.columnIndex="2" GridPane.rowIndex="1"/>
+                    <TextField fx:id="txtTasaComision" promptText="Ej: 0.15" GridPane.columnIndex="3" GridPane.rowIndex="1"/>
+
+                    <Label text="Monto Vendido:" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+                    <TextField fx:id="txtMontoVendido" promptText="Ej: 3000" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+                </GridPane>
+                <TextArea fx:id="txtAreaVendedor" prefHeight="200" editable="false"/>
+                <HBox spacing="10">
+                    <Button text="Crear Empleado" onAction="#onCrearEmpleadoVendedor"/>
+                    <Button text="Borrar" onAction="#onBorrarVendedor"/>
+                    <Button text="Salir" onAction="#onSalir"/>
+                </HBox>
+            </VBox>
+        </Tab>
+
+        <Tab text="Empleado Permanente" closable="false">
+            <VBox spacing="10">
+                <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+                <GridPane hgap="10" vgap="10">
+                    <Label text="DNI:" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                    <TextField fx:id="txtDniPermanente" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+                    <Label text="Apellidos:" GridPane.columnIndex="2" GridPane.rowIndex="0"/>
+                    <TextField fx:id="txtApellidosPermanente" GridPane.columnIndex="3" GridPane.rowIndex="0"/>
+
+                    <Label text="Nombres:" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                    <TextField fx:id="txtNombresPermanente" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+                    <Label text="Sueldo Base:" GridPane.columnIndex="2" GridPane.rowIndex="1"/>
+                    <TextField fx:id="txtSueldoBase" GridPane.columnIndex="3" GridPane.rowIndex="1"/>
+
+                    <Label text="Tipo Afiliación:" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+                    <ComboBox fx:id="cmbAfiliacion" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+                </GridPane>
+                <TextArea fx:id="txtAreaPermanente" prefHeight="200" editable="false"/>
+                <HBox spacing="10">
+                    <Button text="Crear Empleado" onAction="#onCrearEmpleadoPermanente"/>
+                    <Button text="Borrar" onAction="#onBorrarPermanente"/>
+                    <Button text="Salir" onAction="#onSalir"/>
+                </HBox>
+            </VBox>
+        </Tab>
+    </tabs>
+</TabPane>
